@@ -1,0 +1,83 @@
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap');
+ 
+/* ── Nav container ── */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0f1740;
+  padding: 14px 32px;
+  font-family: 'DM Sans', sans-serif;
+  box-shadow: 0 2px 16px rgba(15, 23, 60, 0.18);
+ 
+  /* Optional: stick to top of page */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+ 
+/* ── Brand / logo slot (optional — add a <span className="nav-brand"> if needed) ── */
+.nav-brand {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+  margin-right: auto;   /* pushes links to the right */
+  text-decoration: none;
+}
+ 
+/* ── Push links to right when no brand is present ── */
+.nav a:first-child {
+  margin-right: auto;
+}
+ 
+/* ── All nav links ── */
+.nav a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 50px;
+  letter-spacing: 0.02em;
+  transition: color 0.2s ease, background 0.2s ease;
+  white-space: nowrap;
+}
+ 
+/* ── Hover state ── */
+.nav a:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+}
+ 
+/* ── Active / current page ── */
+.nav a.active {
+  color: #0f1740;
+  background: #ffffff;
+  font-weight: 600;
+}
+ 
+/* ── Special CTA-style for Login / Register links ── */
+.nav a.nav-login {
+  color: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+}
+ 
+.nav a.nav-login:hover {
+  border-color: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+ 
+.nav a.nav-register {
+  color: #0f1740;
+  background: #ffffff;
+  font-weight: 600;
+}
+ 
+.nav a.nav-register:hover {
+  background: #e8ecf7;
+}
+ 
+
+

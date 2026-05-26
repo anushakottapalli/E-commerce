@@ -1,0 +1,193 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap');
+
+/* ── Page background ── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #eef0f8;
+  min-height: 100vh;
+}
+/* Add this to your login CSS */
+.login-wrapper {
+  background: #ffffff;
+  border-radius: 24px;
+  width: 340px;
+  padding-bottom: 32px;
+  box-shadow: 0 10px 48px rgba(15, 23, 60, 0.13);
+  overflow: hidden;
+  animation: cardIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  
+  /* Add these lines ↓ */
+  margin: 60px auto;   /* centers the card horizontally */
+}
+/* ─────────────────────────────────────────
+   CARD
+───────────────────────────────────────── */
+.login-wrapper {
+  background: #ffffff;
+  border-radius: 24px;
+  width: 340px;
+  padding-bottom: 32px;
+  box-shadow: 0 10px 48px rgba(15, 23, 60, 0.13);
+  overflow: hidden;
+  animation: cardIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0)    scale(1);    }
+}
+
+/* ─────────────────────────────────────────
+   HEADER  (dark navy tab)
+───────────────────────────────────────── */
+.login-wrapper h1 {
+  background: #0f1740;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  padding: 16px 0 14px;
+  letter-spacing: 0.06em;
+  border-radius: 0 0 18px 18px;
+  margin-bottom: 32px;
+}
+
+/* ─────────────────────────────────────────
+   FORM
+───────────────────────────────────────── */
+.form {
+  padding: 0 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* ─────────────────────────────────────────
+   FIELD  (floating label + pill input)
+───────────────────────────────────────── */
+.field {
+  position: relative;
+}
+
+.field label {
+  position: absolute;
+  top: -9px;
+  left: 16px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #6b7280;
+  background: #ffffff;
+  padding: 0 5px;
+  letter-spacing: 0.03em;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.field input {
+  width: 100%;
+  height: 50px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 50px;
+  padding: 0 46px 0 20px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  color: #111827;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.field input:focus {
+  border-color: #0f1740;
+  box-shadow: 0 0 0 3.5px rgba(15, 23, 60, 0.09);
+}
+
+/* right-side icon — add <span className="field-icon"> in JSX */
+.field-icon {
+  position: absolute;
+  right: 17px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  font-size: 17px;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+
+/* ─────────────────────────────────────────
+   FORGOT PASSWORD
+───────────────────────────────────────── */
+.forgot {
+  text-align: right;
+  margin-top: -12px;
+}
+
+.forgot a {
+  font-size: 12px;
+  color: #6b7280;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.forgot a:hover { color: #0f1740; }
+
+/* ─────────────────────────────────────────
+   PRIMARY BUTTON
+───────────────────────────────────────── */
+.btn {
+  width: 100%;
+  height: 50px;
+  background: #0f1740;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  background: #1b2a6e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(15, 23, 60, 0.28);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* ─────────────────────────────────────────
+   SWITCH LINK
+───────────────────────────────────────── */
+.switch {
+  text-align: center;
+  font-size: 13.5px;
+  color: #6b7280;
+  margin-top: -4px;
+}
+
+.switch a {
+  color: #0f1740;
+  font-weight: 700;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.switch a:hover { opacity: 0.7; }
